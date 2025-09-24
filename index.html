@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Era - Música Pop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff4d4d, #4d79ff);
+      color: #fff;
+    }
+    header {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ffe600;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 15px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: rgba(255,255,255,0.5);
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .artists, .songs, .playlists {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(0,0,0,0.4);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #ffe600;
+    }
+    iframe {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: rgba(0,0,0,0.6);
+      text-align: center;
+      padding: 20px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>New Era</h1>
+    <nav>
+      <a href="#artistas">Artistas</a>
+      <a href="#canciones">Canciones Recomendadas</a>
+      <a href="#playlists">Playlists</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="section" id="artistas">
+    <h2>Artistas Pop Destacados</h2>
+    <div class="artists">
+      <div class="card"><h3>The Weeknd</h3><p>Artista canadiense reconocido por su estilo único y éxitos globales como “Blinding Lights”.</p></div>
+      <div class="card"><h3>Adele</h3><p>Cantante británica de poderosa voz, ganadora de múltiples premios Grammy.</p></div>
+      <div class="card"><h3>Chase Atlantic</h3><p>Banda australiana de pop alternativo con sonidos R&B y electrónicos.</p></div>
+      <div class="card"><h3>Ariana Grande</h3><p>Estrella pop estadounidense con un rango vocal impresionante y hits mundiales.</p></div>
+      <div class="card"><h3>Dua Lipa</h3><p>Cantante británica que fusiona pop y dance, conocida por “Don’t Start Now”.</p></div>
+      <div class="card"><h3>Shawn Mendes</h3><p>Artista canadiense de baladas pop y éxitos juveniles.</p></div>
+      <div class="card"><h3>Billie Eilish</h3><p>Cantante estadounidense de estilo innovador y atmosférico.</p></div>
+      <div class="card"><h3>Ed Sheeran</h3><p>Cantante y compositor británico con baladas románticas y pegajosas.</p></div>
+      <div class="card"><h3>Harry Styles</h3><p>Ex miembro de One Direction con un estilo pop-rock único.</p></div>
+      <div class="card"><h3>Taylor Swift</h3><p>Cantautora estadounidense que domina listas con sus álbumes conceptuales.</p></div>
+      <div class="card"><h3>Selena Gomez</h3><p>Cantante y actriz con gran influencia en la música pop actual.</p></div>
+      <div class="card"><h3>Camila Cabello</h3><p>Ex integrante de Fifth Harmony con un estilo pop-latino.</p></div>
+      <div class="card"><h3>Bruno Mars</h3><p>Cantante y productor estadounidense de pop, soul y funk.</p></div>
+      <div class="card"><h3>Charlie Puth</h3><p>Reconocido por su talento como productor y cantautor pop.</p></div>
+      <div class="card"><h3>Katy Perry</h3><p>Ícono pop con éxitos globales como “Firework” y “Roar”.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="canciones">
+    <h2>Cinco Canciones Recomendadas</h2>
+    <div class="songs">
+      <div class="card"><h3>Blinding Lights - The Weeknd</h3><p>Canción icónica con sonido retro ochentero.</p></div>
+      <div class="card"><h3>Easy On Me - Adele</h3><p>Balada emotiva que destaca su poderosa voz.</p></div>
+      <div class="card"><h3>Stuck With U - Ariana Grande & Justin Bieber</h3><p>Dúo romántico lanzado durante la pandemia.</p></div>
+      <div class="card"><h3>Levitating - Dua Lipa</h3><p>Canción bailable que fusiona disco y pop moderno.</p></div>
+      <div class="card"><h3>Bad Guy - Billie Eilish</h3><p>Innovador tema pop con un ritmo único y minimalista.</p></div>
+    </div>
+    <h3>Escucha una canción aquí:</h3>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+  </section>
+
+  <section class="section" id="playlists">
+    <h2>Playlists recomendadas</h2>
+    <div class="playlists">
+      <div class="card">
+        <h3>Pop Mix 1</h3>
+        <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M" height="200" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+      <div class="card">
+        <h3>Pop Mix 2</h3>
+        <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DWUa8ZRTfalHk" height="200" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+      <div class="card">
+        <h3>Pop Mix 3</h3>
+        <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1ngEVM0lKrb" height="200" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <h2>Contacto</h2>
+    <p>Teléfono: 2224928496</p>
+    <p>Correo: gonzagajuarezx@gmail.com</p>
+    <p>&copy; 2024 New Era - Música Pop</p>
+  </footer>
+
+</body>
+</html>
